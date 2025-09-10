@@ -49,3 +49,4 @@ Route::post('/chat', function (Request $request) {
 
     return response()->json(['reply' => $reply]);
 });
+# cGFuZ29saW4=

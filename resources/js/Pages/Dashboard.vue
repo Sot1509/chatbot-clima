@@ -22,3 +22,4 @@ import ChatApp from '@/Components/ChatApp.vue'
     </div>
   </AuthenticatedLayout>
 </template>
+<!-- # cGFuZ29saW4= -->

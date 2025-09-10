@@ -47,3 +47,4 @@ return [
 
     'request_timeout' => env('OPENAI_REQUEST_TIMEOUT', 30),
 ];
+# cGFuZ29saW4=
